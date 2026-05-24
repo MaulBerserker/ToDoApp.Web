@@ -1,0 +1,83 @@
+﻿@page "/"
+
+<style>
+.home-container{
+    display:flex;
+    height:100vh;
+}
+
+.left-side{
+    flex:1;
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    padding-left:120px;
+}
+
+.right-side{
+    flex:1;
+
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+
+    padding-right:120px;
+}
+
+.login-card{
+    width:380px;
+    padding:32px;
+
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+}
+
+</style>
+
+<div class="home-container">
+
+    <div class="left-side">
+
+        <h1>TodoApp</h1>
+
+        <p>
+            Organize your tasks and stay focused.
+        </p>
+
+    </div>
+
+    <div class="right-side">
+
+        <MudCard Class="login-card">
+
+            <MudText Typo="Typo.h5">
+                Login
+            </MudText>
+
+            <MudTextField T="string"
+                          Label="Email"
+                          Variant="Variant.Outlined"
+                          FullWidth="true" />
+
+            <MudTextField T="string"
+                          Label="Password"
+                          InputType="InputType.Password"
+                          Variant="Variant.Outlined"
+                          FullWidth="true" />
+
+            <MudButton Variant="Variant.Filled"
+                       Color="Color.Primary"
+                       FullWidth="true">
+                Sign In
+            </MudButton>
+
+        </MudCard>
+
+    </div>
+
+</div>
